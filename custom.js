@@ -22,10 +22,11 @@
     };
     var WA='https://wa.me/966564121602';
     var CAT={
-      mom:'/%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%A3%D9%85%D9%88%D9%85%D8%A9/c1953957153',
-      kids:'/%D9%82%D8%B5%D8%B5-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84/c447407648',
-      work:'/%D8%A7%D9%84%D9%88%D8%B1%D8%B4-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9/c1221445415'
+      mom:encodeURI('/القيم-والأخلاق/c1953957153'),
+      kids:encodeURI('/قصص-ما-قبل-النوم/c447407648'),
+      work:encodeURI('/ورشة-طفلي-كاتب/p1266059658')
     };
+    var BOOK={url:encodeURI('/أمومة-بيضاء/p1178163609'),img:'https://cdn.salla.sa/YgoKDQ/835b480f-928f-47a2-b1eb-ba1de04f3b1f-666.40625x1000-SUhEqLsE5uR4sZSoNAyMhuMXNnT4LgcCrZdew9W2.jpg'};
     var REV='https://cdn.jsdelivr.net/gh/Ahmed-Shoman/sara-almahady@9a5ffb19bfd81d678a806f8a445999dbe843bbc6/img/';
     var REVIEWS=['04-review1','05-review2','06-review3','07-review4','08-review5'];
     /* category links are relative to the store root (works on the domain and on salla.sa/SaraAlwahedy) */
@@ -57,7 +58,7 @@
     header.parentNode.insertBefore(el('<div class="sa sa-ann">شحن مجاني للطلبات فوق <b>200 ر.س</b> &nbsp;•&nbsp; هدية تغليف مع كل طلب &nbsp;•&nbsp; التوصيل لجميع مدن المملكة</div>'),header);
 
     /* mobile bar (all pages) */
-    document.body.appendChild(el('<div class="sa sa-mbar"><a class="btn btn-p" href="'+(document.body.classList.contains('index')?'#sa-shop':u('/'))+'">'+ic('cart','width:20px;height:20px')+'تسوّق الآن</a><a class="btn btn-o" href="'+WA+'" target="_blank" rel="noopener">'+ic('wa','width:20px;height:20px')+'واتساب</a></div>'));
+    document.body.appendChild(el('<div class="sa sa-mbar"><a class="btn btn-p" href="'+u('/cart')+'">'+ic('cart','width:20px;height:20px')+'السلة</a><a class="btn btn-o" href="'+WA+'" target="_blank" rel="noopener">'+ic('wa','width:20px;height:20px')+'واتساب</a></div>'));
     document.body.classList.add('has-sa-mbar');
 
     if(!document.body.classList.contains('index')||!main)return;
@@ -69,17 +70,23 @@
     var hero=el('<section class="sa sa-hero"><div class="wrap g"><div class="tx">'+
       '<span class="eyebrow">أم، كاتبة، مدربة، وصانعة محتوى</span>'+
       '<h1>أكتب للصغار، وأشارككِ ما تعلّمته في <em>أمومتي</em> 🤍🫂</h1>'+
-      '<p class="lead">مجموعة مختارة بعناية من القصص والكتب والأنشطة التي تصنع لعائلتك لحظات قراءة دافئة، وتنمّي في أطفالك حبّ المعرفة والأخلاق الجميلة.</p>'+
-      '<div class="cta"><a class="btn btn-p" href="#sa-shop">'+ic('cart')+'تسوّق الآن</a><a class="btn btn-o" href="#sa-cats">تصفّح الأقسام</a></div>'+
+      '<p class="lead">هنا تجدين كتبي عن الأمومة، وقصصي للصغار، وورشة أشاركِ فيها ما تعلّمته وجرّبته.</p>'+
+      '<div class="cta"><a class="btn btn-p" href="#sa-shop">'+ic('book')+'تصفّحي الكتب</a><a class="btn btn-o" href="'+u(CAT.work)+'">تفاصيل الورشة</a></div>'+
       '<div class="mini"><div>'+ic('truck')+'شحن سريع</div><div>'+ic('shield')+'دفع آمن</div><div>'+ic('ret')+'استبدال خلال 14 يوماً</div></div>'+
       '</div><div class="art"><div class="frame"><img src="'+IMG.logo+'" alt="Sara Alwahedy — عائلة تقرأ كتاباً مفتوحاً"></div>'+
-      '<div class="chip b">'+ic('gift')+'تغليف هدية مجاني</div></div></div></section>');
+      '</div></div></section>');
+
+    var feat=el('<section class="sa sa-sec sa-feat"><div class="wrap"><div class="sa-feat-box">'+
+      '<a class="sa-feat-img" href="'+u(BOOK.url)+'"><img src="'+BOOK.img+'" alt="كتاب أمومة بيضاء"></a>'+
+      '<div class="sa-feat-tx"><span class="eyebrow">من مكتبة سارة</span><h2>أمومة بيضاء</h2>'+
+      '<blockquote>هذا هو الكتاب الذي كنت أبحث عنه في أمومتي، وحين لم أجده كتبته. 🤍</blockquote>'+
+      '<a class="btn btn-p" href="'+u(BOOK.url)+'">'+ic('book')+'تعرّفي على الكتاب</a></div></div></div></section>');
 
     function cat(href,bg,fg,icon,t,s){return '<a class="sa-cat" href="'+u(href)+'" style="--bg1:'+bg+';--fg1:'+fg+'"><div class="ph"><svg><use href="#sa-'+icon+'"/></svg></div><h3>'+t+'</h3><span>'+s+'</span></a>';}
     var cats=el('<section class="sa sa-sec" id="sa-cats"><div class="wrap"><div class="head"><span class="eyebrow">تسوّق بسهولة</span><h2>اختر ما يناسب عائلتك</h2><p>أقسام واضحة تختصر عليك الطريق إلى القصة أو الأداة المناسبة لعمر طفلك.</p></div><div class="sa-cats sa-cats-3">'+
-      cat(CAT.mom,'#FDE7E9','#B04A66','heart','كتب الأمومة','رفيقكِ في رحلة الأمومة')+
-      cat(CAT.kids,'#F4EBD9','#A67C37','moon','قصص الأطفال','حكايات تُقرأ معاً وتغرس القيم')+
-      cat(CAT.work,'#E7EFE4','#5F7F5B','sparkle','الورش التدريبية','مهارات تتعلمينها وتطبقينها مع طفلك')+
+      cat(CAT.mom,'#FDE7E9','#B04A66','heart','كتب الأمومة والتربية','رفيقكِ في رحلة الأمومة')+
+      cat(CAT.kids,'#F4EBD9','#A67C37','moon','كتب وقصص للأطفال','قصص تقرئينها مع طفلك')+
+      cat(CAT.work,'#E7EFE4','#5F7F5B','sparkle','الورشة','«طفلي كاتب»: علّمي طفلك كتابة القصة')+
       '</div></div></section>');
 
     var trust=el('<section class="sa sa-trust"><div class="wrap"><div class="sa-tg">'+
@@ -116,6 +123,7 @@
     /* placement */
     var anchor=first||end;
     main.insertBefore(hero,anchor);
+    main.insertBefore(feat,anchor);
     main.insertBefore(cats,anchor);
     if(products){
       var sh=document.createElement('span');sh.id='sa-shop';products.parentNode.insertBefore(sh,products);
