@@ -55,7 +55,7 @@
     document.body.insertAdjacentHTML('afterbegin',sprite);
 
     /* announcement bar (all pages) */
-    header.parentNode.insertBefore(el('<div class="sa sa-ann">شحن مجاني للطلبات فوق <b>200 ر.س</b> &nbsp;•&nbsp; هدية تغليف مع كل طلب &nbsp;•&nbsp; التوصيل لجميع مدن المملكة</div>'),header);
+    header.parentNode.insertBefore(el('<div class="sa sa-ann">توصيل مجاني لجميع مدن المملكة</div>'),header);
 
     /* mobile bar (all pages) */
     document.body.appendChild(el('<div class="sa sa-mbar"><a class="btn btn-p" href="'+u('/cart')+'">'+ic('cart','width:20px;height:20px')+'السلة</a><a class="btn btn-o" href="'+WA+'" target="_blank" rel="noopener">'+ic('wa','width:20px;height:20px')+'واتساب</a></div>'));
@@ -90,7 +90,7 @@
       '</div></div></section>');
 
     var trust=el('<section class="sa sa-trust"><div class="wrap"><div class="sa-tg">'+
-      '<div class="sa-tc"><div class="ti">'+ic('truck')+'</div><h3>شحن سريع</h3><p>توصيل لجميع مدن المملكة، وشحن مجاني فوق 200 ر.س</p></div>'+
+      '<div class="sa-tc"><div class="ti">'+ic('truck')+'</div><h3>توصيل مجاني</h3><p>توصيل مجاني لجميع مدن المملكة</p></div>'+
       '<div class="sa-tc"><div class="ti">'+ic('shield')+'</div><h3>دفع آمن</h3><p>بوابات دفع موثوقة وبياناتك محمية بالكامل</p></div>'+
       '<div class="sa-tc"><div class="ti">'+ic('ret')+'</div><h3>ضمان الاستبدال</h3><p>استبدال أو استرجاع خلال 14 يوماً في حال وجود عيب</p></div>'+
       '<div class="sa-tc"><div class="ti">'+ic('help')+'</div><h3>دعم يهتم بك</h3><p>فريقنا يجيبك عبر واتساب خلال ساعات العمل</p></div>'+
