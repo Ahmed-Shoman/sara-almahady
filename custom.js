@@ -55,7 +55,6 @@
     document.body.insertAdjacentHTML('afterbegin',sprite);
 
     /* announcement bar (all pages) */
-    header.parentNode.insertBefore(el('<div class="sa sa-ann">توصيل مجاني لجميع مدن المملكة</div>'),header);
 
     /* mobile bar (all pages) */
     document.body.appendChild(el('<div class="sa sa-mbar"><a class="btn btn-p" href="'+u('/cart')+'">'+ic('cart','width:20px;height:20px')+'السلة</a><a class="btn btn-o" href="'+WA+'" target="_blank" rel="noopener">'+ic('wa','width:20px;height:20px')+'واتساب</a></div>'));
@@ -90,7 +89,7 @@
       '</div></div></section>');
 
     var trust=el('<section class="sa sa-trust"><div class="wrap"><div class="sa-tg">'+
-      '<div class="sa-tc"><div class="ti">'+ic('truck')+'</div><h3>توصيل مجاني</h3><p>توصيل مجاني لجميع مدن المملكة</p></div>'+
+      '<div class="sa-tc"><div class="ti">'+ic('truck')+'</div><h3>شحن سريع</h3><p>توصيل لجميع مدن المملكة</p></div>'+
       '<div class="sa-tc"><div class="ti">'+ic('shield')+'</div><h3>دفع آمن</h3><p>بوابات دفع موثوقة وبياناتك محمية بالكامل</p></div>'+
       '<div class="sa-tc"><div class="ti">'+ic('ret')+'</div><h3>ضمان الاستبدال</h3><p>استبدال أو استرجاع خلال 14 يوماً في حال وجود عيب</p></div>'+
       '<div class="sa-tc"><div class="ti">'+ic('help')+'</div><h3>دعم يهتم بك</h3><p>فريقنا يجيبك عبر واتساب خلال ساعات العمل</p></div>'+
@@ -113,7 +112,6 @@
       q('ما الأعمار المناسبة للقصص والمنتجات؟','يوضّح كل منتج الفئة العمرية المناسبة له في صفحته، ويمكنك أيضاً مراسلتنا على واتساب لنرشّح لك الأنسب لعمر طفلك.')+
       q('هل يمكنني استبدال المنتج أو إرجاعه؟','نعم، خلال 14 يوماً من الاستلام في حال وجود عيب في الطباعة أو خطأ في الطلب، بشرط أن يكون المنتج بحالته الأصلية.')+
       q('ما طرق الدفع المتاحة؟','تظهر لك جميع طرق الدفع المتاحة عند إتمام الطلب، وكلها عبر بوابات دفع آمنة ومشفّرة.')+
-      q('هل تتوفر خدمة تغليف الهدايا؟','نعم، نقدّم تغليفاً أنيقاً مجانياً مع كل طلب.')+
       '</div></div></section>');
 
     var news=el('<section class="sa sa-news"><div class="wrap"><div class="box"><img class="f1" src="'+IMG.flowerR+'" alt=""><img class="f2" src="'+IMG.flowerL+'" alt="">'+
