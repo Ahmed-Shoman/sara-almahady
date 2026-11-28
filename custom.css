@@ -188,3 +188,7 @@ body.index #sa-cats{padding-bottom:20px}
   .sa-said-row{justify-content:flex-start}
   .sa-said-card{flex-basis:62%}
 }
+
+/* hero headline (longer text) */
+.sa-hero h1{font-size:52px}
+@media (max-width:900px){.sa-hero h1{font-size:32px}}

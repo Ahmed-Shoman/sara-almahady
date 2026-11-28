@@ -67,13 +67,13 @@
     var products=main.querySelector('.s-block--best-offers');
 
     var hero=el('<section class="sa sa-hero"><div class="wrap g"><div class="tx">'+
-      '<span class="eyebrow">قصص وكتب وأدوات تربوية للعائلة</span>'+
-      '<h1>قصةٌ كل ليلة… <em>تجمع العائلة</em> وتغرس القيم</h1>'+
+      '<span class="eyebrow">أم، كاتبة، مدربة، وصانعة محتوى</span>'+
+      '<h1>أكتب للصغار، وأشارككِ ما تعلّمته في <em>أمومتي</em> 🤍🫂</h1>'+
       '<p class="lead">مجموعة مختارة بعناية من القصص والكتب والأنشطة التي تصنع لعائلتك لحظات قراءة دافئة، وتنمّي في أطفالك حبّ المعرفة والأخلاق الجميلة.</p>'+
       '<div class="cta"><a class="btn btn-p" href="#sa-shop">'+ic('cart')+'تسوّق الآن</a><a class="btn btn-o" href="#sa-cats">تصفّح الأقسام</a></div>'+
       '<div class="mini"><div>'+ic('truck')+'شحن سريع</div><div>'+ic('shield')+'دفع آمن</div><div>'+ic('ret')+'استبدال خلال 14 يوماً</div></div>'+
       '</div><div class="art"><div class="frame"><img src="'+IMG.logo+'" alt="Sara Alwahedy — عائلة تقرأ كتاباً مفتوحاً"></div>'+
-      '<div class="chip a">'+ic('book')+'قصص جديدة كل شهر</div><div class="chip b">'+ic('gift')+'تغليف هدية مجاني</div></div></div></section>');
+      '<div class="chip b">'+ic('gift')+'تغليف هدية مجاني</div></div></div></section>');
 
     function cat(href,bg,fg,icon,t,s){return '<a class="sa-cat" href="'+u(href)+'" style="--bg1:'+bg+';--fg1:'+fg+'"><div class="ph"><svg><use href="#sa-'+icon+'"/></svg></div><h3>'+t+'</h3><span>'+s+'</span></a>';}
     var cats=el('<section class="sa sa-sec" id="sa-cats"><div class="wrap"><div class="head"><span class="eyebrow">تسوّق بسهولة</span><h2>اختر ما يناسب عائلتك</h2><p>أقسام واضحة تختصر عليك الطريق إلى القصة أو الأداة المناسبة لعمر طفلك.</p></div><div class="sa-cats sa-cats-3">'+
