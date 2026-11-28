@@ -22,8 +22,8 @@
     };
     var WA='https://wa.me/966564121602';
     var CAT={
-      mom:encodeURI('/القيم-والأخلاق/c1953957153'),
-      kids:encodeURI('/قصص-ما-قبل-النوم/c447407648'),
+      mom:encodeURI('/كتب-الأمومة-والتربية/c1953957153'),
+      kids:encodeURI('/كتب-وقصص-للأطفال/c447407648'),
       work:encodeURI('/ورشة-طفلي-كاتب/p1266059658')
     };
     var BOOK={url:encodeURI('/أمومة-بيضاء/p1178163609'),img:'https://cdn.salla.sa/YgoKDQ/835b480f-928f-47a2-b1eb-ba1de04f3b1f-666.40625x1000-SUhEqLsE5uR4sZSoNAyMhuMXNnT4LgcCrZdew9W2.jpg'};
