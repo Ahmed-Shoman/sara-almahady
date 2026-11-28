@@ -69,7 +69,7 @@
 
     var hero=el('<section class="sa sa-hero"><div class="wrap g"><div class="tx">'+
       '<span class="eyebrow">أم، كاتبة، مدربة، وصانعة محتوى</span>'+
-      '<h1>أكتب للصغار، وأشارككِ ما تعلّمته في <em>أمومتي</em> 🤍🫂</h1>'+
+      '<h1>أكتب للصغار، وأشارككِ ما تعلّمته في <em>أمومتي</em></h1>'+
       '<p class="lead">هنا تجدين كتبي عن الأمومة، وقصصي للصغار، وورشة أشاركِ فيها ما تعلّمته وجرّبته.</p>'+
       '<div class="cta"><a class="btn btn-p" href="#sa-shop">'+ic('book')+'تصفّحي الكتب</a><a class="btn btn-o" href="'+u(CAT.work)+'">تفاصيل الورشة</a></div>'+
       '<div class="mini"><div>'+ic('truck')+'شحن سريع</div><div>'+ic('shield')+'دفع آمن</div><div>'+ic('ret')+'استبدال خلال 14 يوماً</div></div>'+
