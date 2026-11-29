@@ -115,7 +115,7 @@
       '</div></div></section>');
 
     var news=el('<section class="sa sa-news"><div class="wrap"><div class="box"><img class="f1" src="'+IMG.flowerR+'" alt=""><img class="f2" src="'+IMG.flowerL+'" alt="">'+
-      '<span class="eyebrow">انضمّ إلى عائلتنا</span><h2>نسعد بتواصلك معنا</h2><p>اسألينا عن القصة المناسبة لعمر طفلك، أو اطلبي ترشيحاً لهدية مميزة، وسنرد عليك عبر واتساب.</p>'+
+      '<span class="eyebrow">انضمّ إلى عائلتنا</span><h2>نسعد بتواصلك معنا</h2><p>اسألينا عن القصة المناسبة لعمر طفلك، وسنرد عليك عبر واتساب.</p>'+
       '<a class="btn btn-p" href="'+WA+'" target="_blank" rel="noopener">'+ic('wa')+'راسلينا على واتساب</a></div></div></section>');
 
     /* placement */
