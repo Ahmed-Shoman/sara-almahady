@@ -57,8 +57,8 @@
     /* announcement bar (all pages) */
 
     /* mobile bar (all pages) */
-    document.body.appendChild(el('<div class="sa sa-mbar"><a class="btn btn-p" href="'+u('/cart')+'">'+ic('cart','width:20px;height:20px')+'السلة</a><a class="btn btn-o" href="'+WA+'" target="_blank" rel="noopener">'+ic('wa','width:20px;height:20px')+'واتساب</a></div>'));
-    document.body.classList.add('has-sa-mbar');
+    if(document.body.classList.contains('index'))document.body.appendChild(el('<div class="sa sa-mbar"><a class="btn btn-p" href="'+u('/cart')+'">'+ic('cart','width:20px;height:20px')+'السلة</a><a class="btn btn-o" href="'+WA+'" target="_blank" rel="noopener">'+ic('wa','width:20px;height:20px')+'واتساب</a></div>'));
+    if(document.body.classList.contains('index'))document.body.classList.add('has-sa-mbar');
 
     if(!document.body.classList.contains('index')||!main)return;
 
