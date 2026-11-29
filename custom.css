@@ -207,3 +207,7 @@ body.index #sa-cats{padding-bottom:20px}
   .sa-feat blockquote{font-size:19px;border-inline-start:0;border-top:2px solid var(--sa-gold-l);padding:14px 0 0}
   .sa-feat .btn{width:100%}
 }
+
+/* gifting service is not offered — hide Salla's gift widget everywhere */
+salla-gifting,salla-gift-sharing,salla-gift-to-friend,
+[class*="s-gifting"],[class*="gifting-"],.s-product-gifting,.product-gifting{display:none!important}
