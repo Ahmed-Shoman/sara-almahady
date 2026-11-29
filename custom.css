@@ -246,3 +246,9 @@ salla-gifting,salla-gift-sharing,salla-gift-to-friend,
 }
 /* don't truncate long add-to-cart labels on product pages */
 salla-add-product-button button,salla-add-product-button .s-button-text{white-space:normal!important;overflow:visible!important;text-overflow:clip!important}
+
+/* hide Salla's automatic «تخفيضات» (offers) link from menus */
+li:has(> a[href$="/offers"]),a.offers-link,.main-menu a[href$="/offers"]{display:none!important}
+/* appearances section: square-ish cards */
+.sa-meet{background:var(--sa-bg)}
+.sa-meet .sa-said-card img{aspect-ratio:3/4}
