@@ -171,6 +171,12 @@
     main.insertBefore(bundles,anchor);
     main.insertBefore(feat,anchor);
     main.insertBefore(cats,anchor);
+    /* keep the picks slider on the first card (ورشة طفلي كاتب) — no autoplay */
+    var st=0;(function stopAuto(){
+      var sw=document.querySelector('.s-block--best-offers .swiper');var x=sw&&sw.swiper;
+      if(x){if(x.autoplay&&x.autoplay.stop)x.autoplay.stop();x.slideTo(0,0);return;}
+      if(st++<40)setTimeout(stopAuto,250);
+    })();
     if(products){
       var sh=document.createElement('span');sh.id='sa-shop';products.parentNode.insertBefore(sh,products);
       products.parentNode.insertBefore(trust,products.nextSibling);
