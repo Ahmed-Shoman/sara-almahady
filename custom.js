@@ -66,14 +66,17 @@
       var uls=document.querySelectorAll('ul.main-menu');var done=0;
       uls.forEach(function(ul){
         if(ul.querySelector('.sa-menu-link')){done++;return;}
-        var tpl=[].slice.call(ul.children).filter(function(li){var a=li.querySelector('a');return a&&!/\/offers$/.test(a.getAttribute('href')||'')&&getComputedStyle(li).display!=='none';}).pop();
-        if(!tpl)return;
-        MENU.forEach(function(m){
-          var li=tpl.cloneNode(true);li.classList.add('sa-menu-link');
-          li.querySelectorAll('ul,.sub-menu,button,svg,i').forEach(function(x){x.remove();});
-          var a=li.querySelector('a');a.setAttribute('href',u(m[1]));a.textContent=m[0];
-          a.addEventListener('click',function(){var t=document.querySelector(m[1].slice(1));if(t&&document.body.classList.contains('index')){var c=document.querySelector('.mm-ocd--open .mm-ocd__backdrop, .mm-ocd--open');if(c)c.click();}});
-          ul.appendChild(li);
+        var mob=null,desk=null;
+        [].slice.call(ul.children).forEach(function(li){var a=li.querySelector('a');if(!a||/\/offers$/.test(a.getAttribute('href')||''))return;if(/lg:hidden/.test(li.className))mob=li;else desk=li;});
+        var tpls=[desk,mob].filter(Boolean);
+        if(!tpls.length)return;
+        tpls.forEach(function(tpl){
+          MENU.forEach(function(m){
+            var li=tpl.cloneNode(true);li.classList.add('sa-menu-link');
+            li.querySelectorAll('ul,.sub-menu,button,svg,i').forEach(function(x){x.remove();});
+            var a=li.querySelector('a');a.setAttribute('href',u(m[1]));a.textContent=m[0];
+            ul.appendChild(li);
+          });
         });
         done++;
       });
@@ -137,9 +140,13 @@
       '</div></div></section>');
 
     var story=el('<section class="sa sa-sec sa-story" id="sa-story"><div class="wrap g"><div class="pic"><div class="main"><img src="'+IMG.family+'" alt="عائلة سارة الوحيدي"></div><div class="stamp"><span class="script">with love</span><small>صُنع بحب للعائلة</small></div></div>'+
-      '<div><span class="eyebrow">قصتنا</span><h2>بدأت الحكاية من كتابٍ مفتوح على طاولة العائلة</h2>'+
-      '<p>أنا أمّ آمنتُ أن أجمل ما نورّثه لأبنائنا ليس ما نملكه، بل ما نقرؤه معًا، من هذا الإيمان وُلد متجري: مساحة تجمع كتبًا ودورات وورش عمل، لتكون عوناً لكل أمّ وأبٍ يريدان صناعة أبناء صالحين مُصلحين، بنكهة ذكريات دافئة.</p>'+
-      '<p>كل منتج يمرّ بمعيار واحد: هل أقرؤه أو أطبقه على أطفالي بكل اطمئنان؟ إن كان الجواب نعم، وجد طريقه إليكم.</p>'+
+      '<div><span class="eyebrow">تعرّفي على سارة</span><h2>سارة عيسى الوحيدي</h2>'+
+      '<p class="sa-degree">حاصلة على درجة الماجستير في تخصص (القيادة التربوية)</p>'+
+      '<p>أنا أم، كاتبة، مدربة وصانعة محتوى، بدأتُ أكتب من أسئلةٍ رافقتني في أمومتي، ومن مواقف صغيرة مع أبنائي ظللت أفكّر فيها طويلًا حتى لو انتهت!</p>'+
+      '<p>من هنا وُلد (أمومة بيضاء)، كان الكتاب الذي تمنّيت أن أجده في رحلتي كأم، وحين لم أجده كتبته بنفسي، وللصغار أكتب الحكايات التي أحبّ أن أقرأها معهم، نضحك، وأحيانًا نعيد نفس الصفحة التي أحبوها مرارًا، أحبّ هذا الوقت معهم إلى أن نطوي الكتاب، وأقبّلهم، وننام..</p>'+
+      '<p>في هذه المكتبة أشارككِ كتبي وقصصي، وفي دوراتي وورش عملي نأخذ وقتًا لنفكّر معًا كيف نعين أنفسنا وأبناءنا على أن نكون صالحين مُصلحين وسعداء في الدارين..</p>'+
+      '<p>هنا أيضًا تجدين مختارات من لقاءاتي في البودكاست ومشاركاتي في المؤتمرات، حيث تحدّثتُ عن التربية وأسئلةٍ نعيشها في بيوتنا كل يوم..</p>'+
+      '<p class="sa-welcome">أهلًا بكِ في مكتبتي، في هذا الركن من بيتي، يسعدني أن يجد شيءٌ مما فكّرتُ فيه وكتبتُه مكانًا في بيتكِ وقلبكِ أيضًا. 🏠🫂💞</p>'+
       '<div class="sa-vals"><div>'+ic('book')+'محتوى هادف</div><div>'+ic('heart')+'قيم أصيلة</div><div>'+ic('sparkle')+'جودة مختارة</div></div>'+
       '<span class="script sign">Sara</span></div></div></section>');
 
