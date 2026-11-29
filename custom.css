@@ -251,4 +251,4 @@ salla-add-product-button button,salla-add-product-button .s-button-text{white-sp
 li:has(> a[href$="/offers"]),a.offers-link,.main-menu a[href$="/offers"]{display:none!important}
 /* appearances section: square-ish cards */
 .sa-meet{background:var(--sa-bg)}
-.sa-meet .sa-said-card img{aspect-ratio:3/4}
+.sa-meet .sa-said-card img{aspect-ratio:3/4;object-fit:contain;background:#fff}

@@ -124,7 +124,7 @@
 
     var MEET='https://cdn.jsdelivr.net/gh/Ahmed-Shoman/sara-almahady@c0f92a68529286263422035e0b3b78d194cc653a/img/';
     var MEETS=[['21-podcast','بودكاست يدي بيدك — كيف نساعد أبناءنا في التخطيط ووضع أهداف حياتية؟'],['22-conf-2025a','مؤتمر الاتصال والتواصل الأسري 2025'],['23-conf-2025b','مؤتمر الاتصال والتواصل الأسري 2025'],['24-conf-2026','مؤتمر المسؤولية الواعية 2026']];
-    var meet=el('<section class="sa sa-sec sa-said sa-meet" id="sa-meet"><div class="wrap"><div class="head"><span class="eyebrow">لقاءات ومشاركات</span><h2>لقاءات ومشاركات</h2><p>مختارات من مشاركاتي في المؤتمرات وحواراتي في البودكاست حول التربية والحياة الأسرية..</p></div><div class="sa-said-row">'+
+    var meet=el('<section class="sa sa-sec sa-said sa-meet" id="sa-meet"><div class="wrap"><div class="head"><span class="eyebrow">من حضوري ومشاركاتي</span><h2>لقاءات ومشاركات</h2><p>مختارات من مشاركاتي في المؤتمرات وحواراتي في البودكاست حول التربية والحياة الأسرية..</p></div><div class="sa-said-row">'+
       MEETS.map(function(m){return '<a class="sa-said-card" href="'+MEET+m[0]+'.jpg" target="_blank" rel="noopener"><img loading="lazy" src="'+MEET+m[0]+'.jpg" alt="'+m[1]+'"></a>';}).join('')+
       '</div></div></section>');
 
