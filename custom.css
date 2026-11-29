@@ -215,3 +215,34 @@ salla-gifting,salla-gift-sharing,salla-gift-to-friend,
 /* author name above hero eyebrow */
 .sa-hero .sa-name{font-family:'Amiri',serif;font-weight:700;font-size:34px;line-height:1.2;color:var(--sa-rose-d);margin-bottom:4px}
 @media (max-width:900px){.sa-hero .sa-name{font-size:28px}}
+
+/* book bundles (top of homepage, calm & compact) */
+.sa-bundles{padding:56px 0 20px}
+.sa-bundles .head{margin-bottom:30px}
+.sa-bdl-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:980px;margin-inline:auto}
+.sa-bdl{display:grid;grid-template-columns:200px 1fr;background:#fff;border:1px solid var(--sa-line);border-radius:var(--sa-r);overflow:hidden;transition:.3s}
+.sa-bdl:hover{box-shadow:var(--sa-sh);border-color:var(--sa-rose)}
+.sa-bdl-img{position:relative;background:linear-gradient(180deg,#FFF1F2,#fff);display:block}
+.sa-bdl-img img{width:100%;height:100%;object-fit:cover;display:block;min-height:200px}
+.sa-bdl-save{position:absolute;top:12px;right:12px;background:var(--sa-rose-d);color:#fff;font-size:12.5px;font-weight:800;padding:3px 12px;border-radius:999px}
+.sa-bdl-bd{padding:20px 22px;display:flex;flex-direction:column;gap:6px}
+.sa-bdl-bd h3{font-family:'Tajawal',sans-serif!important;font-weight:800;font-size:20px;margin:0}
+.sa-bdl-bd h3 a{color:var(--sa-ink);text-decoration:none}
+.sa-bdl-bd p{margin:0;color:var(--sa-muted);font-size:14.5px;line-height:1.7}
+.sa-bdl-pr{display:flex;align-items:baseline;gap:10px;margin-top:auto;padding-top:6px}
+.sa-bdl-pr b{font-size:24px;color:var(--sa-rose-d);font-weight:800}
+.sa-bdl-pr s{color:#a98d95;font-size:15px}
+.sa .sa-bdl-add{padding:11px 16px;font-size:15px;border:0;cursor:pointer;width:100%;font-family:inherit;white-space:normal}
+.sa .sa-bdl-add[disabled]{opacity:.7}
+@media (max-width:900px){
+  .sa-bundles{padding:36px 0 10px}
+  .sa-bdl-grid{grid-template-columns:1fr;gap:14px}
+  .sa-bdl{grid-template-columns:130px 1fr}
+  .sa-bdl-img img{min-height:160px}
+  .sa-bdl-bd{padding:14px 14px}
+  .sa-bdl-bd h3{font-size:17px}.sa-bdl-bd p{font-size:13px}
+  .sa-bdl-pr b{font-size:20px}
+  .sa .sa-bdl-add{font-size:14px;padding:10px 8px}
+}
+/* don't truncate long add-to-cart labels on product pages */
+salla-add-product-button button,salla-add-product-button .s-button-text{white-space:normal!important;overflow:visible!important;text-overflow:clip!important}

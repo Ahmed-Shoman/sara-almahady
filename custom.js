@@ -75,6 +75,26 @@
       '</div><div class="art"><div class="frame"><img src="'+IMG.logo+'" alt="Sara Alwahedy — عائلة تقرأ كتاباً مفتوحاً"></div>'+
       '</div></div></section>');
 
+    function bundle(id,url,img,name,inc,price,old,save){
+      return '<div class="sa-bdl">'+
+        '<a class="sa-bdl-img" href="'+u(encodeURI(url))+'"><img loading="lazy" src="'+img+'" alt="'+name+'"><span class="sa-bdl-save">'+save+'</span></a>'+
+        '<div class="sa-bdl-bd"><h3><a href="'+u(encodeURI(url))+'">'+name+'</a></h3><p>'+inc+'</p>'+
+        '<div class="sa-bdl-pr"><b>'+price+' ر.س</b><s>'+old+' ر.س</s></div>'+
+        '<button type="button" class="btn btn-p sa-bdl-add" data-id="'+id+'" data-url="'+u(encodeURI(url))+'">'+ic('cart')+'أضيفي الباقة إلى السلة</button></div></div>';
+    }
+    var bundles=el('<section class="sa sa-bundles" id="sa-bundles"><div class="wrap"><div class="head"><span class="eyebrow">باقات الكتب</span><h2>وفّري مع الباقات</h2></div><div class="sa-bdl-grid">'+
+      bundle(1087899899,'/باقة-القصص-الثلاث/p1087899899','https://cdn.files.salla.network/other/1767671972/8702194a-9bb4-42a0-a6ed-def7589ca7ca-standard.webp','باقة القصص الثلاث','بيت بلا صوت · مذكرات ياسمين · سأظل أحبك للأبد','75','85','وفّري 10 ريال')+
+      bundle(1820473029,'/باقة-الكتب-الأربعة/p1820473029','https://cdn.files.salla.network/other/1767671972/a4962950-7b5d-481b-8a79-af21d5bb4d43-standard.webp','باقة الكتب الأربعة','كل الكتب المتوفرة: أمومة بيضاء + القصص الثلاث','113','127','وفّري 14 ريال')+
+      '</div></div></section>');
+    bundles.addEventListener('click',function(e){
+      var b=e.target.closest('.sa-bdl-add'); if(!b)return;
+      e.preventDefault();
+      if(window.salla&&salla.cart&&salla.cart.addItem){
+        b.disabled=true;
+        Promise.resolve(salla.cart.addItem(Number(b.dataset.id))).catch(function(){location.href=b.dataset.url;}).then(function(){b.disabled=false;});
+      }else{location.href=b.dataset.url;}
+    });
+
     var feat=el('<section class="sa sa-sec sa-feat"><div class="wrap"><div class="sa-feat-box">'+
       '<a class="sa-feat-img" href="'+u(BOOK.url)+'"><img src="'+BOOK.img+'" alt="كتاب أمومة بيضاء"></a>'+
       '<div class="sa-feat-tx"><span class="eyebrow">من مكتبة سارة</span><h2>أمومة بيضاء</h2>'+
@@ -121,6 +141,7 @@
     /* placement */
     var anchor=first||end;
     main.insertBefore(hero,anchor);
+    main.insertBefore(bundles,anchor);
     main.insertBefore(feat,anchor);
     main.insertBefore(cats,anchor);
     if(products){
