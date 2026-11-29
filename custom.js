@@ -67,7 +67,7 @@
     var products=main.querySelector('.s-block--best-offers');
 
     var hero=el('<section class="sa sa-hero"><div class="wrap g"><div class="tx">'+
-      '<span class="eyebrow">أم، كاتبة، مدربة، وصانعة محتوى</span>'+
+      '<div class="sa-name">سارة الوحيدي</div><span class="eyebrow">أم، كاتبة، مدربة، وصانعة محتوى</span>'+
       '<h1>أكتب للصغار، وأشارككِ ما تعلّمته في <em>أمومتي</em></h1>'+
       '<p class="lead">هنا تجدين كتبي عن الأمومة، وقصصي للصغار، وورشة أشاركِ فيها ما تعلّمته وجرّبته.</p>'+
       '<div class="cta"><a class="btn btn-p" href="#sa-shop">'+ic('book')+'تصفّحي الكتب</a><a class="btn btn-o" href="'+u(CAT.work)+'">تفاصيل الورشة</a></div>'+
@@ -95,7 +95,7 @@
       '<div class="sa-tc"><div class="ti">'+ic('help')+'</div><h3>دعم يهتم بك</h3><p>فريقنا يجيبك عبر واتساب خلال ساعات العمل</p></div>'+
       '</div></div></section>');
 
-    var story=el('<section class="sa sa-sec sa-story" id="sa-story"><div class="wrap g"><div class="pic"><div class="main"><img src="'+IMG.family+'" alt="عائلة سارة الواحدي"></div><div class="stamp"><span class="script">with love</span><small>صُنع بحب للعائلة</small></div></div>'+
+    var story=el('<section class="sa sa-sec sa-story" id="sa-story"><div class="wrap g"><div class="pic"><div class="main"><img src="'+IMG.family+'" alt="عائلة سارة الوحيدي"></div><div class="stamp"><span class="script">with love</span><small>صُنع بحب للعائلة</small></div></div>'+
       '<div><span class="eyebrow">قصتنا</span><h2>بدأت الحكاية من كتابٍ مفتوح على طاولة العائلة</h2>'+
       '<p>أنا أمّ آمنتُ أن أجمل ما نورّثه لأبنائنا ليس ما نملكه، بل ما نقرؤه معًا، من هذا الإيمان وُلد متجري: مساحة تجمع كتبًا وورشة عمل، لتكون عوناً لكل أمّ وأبٍ يريدان صناعة ذكريات دافئة.</p>'+
       '<p>كل منتج يمرّ بمعيار واحد: هل أقرؤه أو أطبقه على أطفالي بكل اطمئنان؟ إن كان الجواب نعم، وجد طريقه إليكم.</p>'+
