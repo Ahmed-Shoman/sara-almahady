@@ -60,6 +60,26 @@
     if(document.body.classList.contains('index'))document.body.appendChild(el('<div class="sa sa-mbar"><a class="btn btn-p" href="'+u('/cart')+'">'+ic('cart','width:20px;height:20px')+'السلة</a><a class="btn btn-o" href="'+WA+'" target="_blank" rel="noopener">'+ic('wa','width:20px;height:20px')+'واتساب</a></div>'));
     if(document.body.classList.contains('index'))document.body.classList.add('has-sa-mbar');
 
+    /* extra links in the main menu (desktop + mobile side menu) */
+    var MENU=[['تعرّفي على سارة','/#sa-story'],['المشاركات واللقاءات','/#sa-meet']];
+    var tries=0;(function addMenu(){
+      var uls=document.querySelectorAll('ul.main-menu');var done=0;
+      uls.forEach(function(ul){
+        if(ul.querySelector('.sa-menu-link')){done++;return;}
+        var tpl=[].slice.call(ul.children).filter(function(li){var a=li.querySelector('a');return a&&!/\/offers$/.test(a.getAttribute('href')||'')&&getComputedStyle(li).display!=='none';}).pop();
+        if(!tpl)return;
+        MENU.forEach(function(m){
+          var li=tpl.cloneNode(true);li.classList.add('sa-menu-link');
+          li.querySelectorAll('ul,.sub-menu,button,svg,i').forEach(function(x){x.remove();});
+          var a=li.querySelector('a');a.setAttribute('href',u(m[1]));a.textContent=m[0];
+          a.addEventListener('click',function(){var t=document.querySelector(m[1].slice(1));if(t&&document.body.classList.contains('index')){var c=document.querySelector('.mm-ocd--open .mm-ocd__backdrop, .mm-ocd--open');if(c)c.click();}});
+          ul.appendChild(li);
+        });
+        done++;
+      });
+      if((done<uls.length||!uls.length)&&tries++<40)setTimeout(addMenu,250);
+    })();
+
     if(!document.body.classList.contains('index')||!main)return;
 
     var first=main.querySelector('section.s-block');
@@ -102,10 +122,11 @@
       '<a class="btn btn-p" href="'+u(BOOK.url)+'">'+ic('book')+'تعرّفي على الكتاب</a></div></div></div></section>');
 
     function cat(href,bg,fg,icon,t,s){return '<a class="sa-cat" href="'+u(href)+'" style="--bg1:'+bg+';--fg1:'+fg+'"><div class="ph"><svg><use href="#sa-'+icon+'"/></svg></div><h3>'+t+'</h3><span>'+s+'</span></a>';}
-    var cats=el('<section class="sa sa-sec" id="sa-cats"><div class="wrap"><div class="head"><span class="eyebrow">تسوّق بسهولة</span><h2>اختر ما يناسب عائلتك</h2><p>أقسام واضحة تختصر عليك الطريق إلى القصة أو الأداة المناسبة لعمر طفلك.</p></div><div class="sa-cats sa-cats-3">'+
+    var cats=el('<section class="sa sa-sec" id="sa-cats"><div class="wrap"><div class="head"><span class="eyebrow">تسوّق بسهولة</span><h2>اختر ما يناسب عائلتك</h2><p>أقسام واضحة تختصر عليك الطريق إلى القصة أو الأداة المناسبة لعمر طفلك.</p></div><div class="sa-cats sa-cats-4">'+
       cat(CAT.mom,'#FDE7E9','#B04A66','heart','كتب الأمومة والتربية','رفيقكِ في رحلة الأمومة')+
       cat(CAT.kids,'#F4EBD9','#A67C37','moon','كتب وقصص للأطفال','قصص تقرئينها مع طفلك')+
       cat(CAT.work,'#E7EFE4','#5F7F5B','sparkle','الدورات وورش العمل','دورات وورش عمل أشاركك فيها ما تعلّمته')+
+      cat('/#sa-meet','#FADDE3','#C0587A','chat','مشاركات ولقاءات','من المؤتمرات وحوارات البودكاست')+
       '</div></div></section>');
 
     var trust=el('<section class="sa sa-trust"><div class="wrap"><div class="sa-tg">'+

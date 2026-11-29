@@ -252,3 +252,11 @@ li:has(> a[href$="/offers"]),a.offers-link,.main-menu a[href$="/offers"]{display
 /* appearances section: square-ish cards */
 .sa-meet{background:var(--sa-bg)}
 .sa-meet .sa-said-card img{aspect-ratio:3/4;object-fit:contain;background:#fff}
+
+/* 4 category cards */
+.sa-cats.sa-cats-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:900px){
+  .sa-cats.sa-cats-4{grid-template-columns:1fr 1fr}
+  .sa-cats.sa-cats-4 .sa-cat:last-child{grid-column:auto}
+}
+html{scroll-padding-top:90px}
