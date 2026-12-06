@@ -151,9 +151,10 @@
       '<span class="script sign">Sara</span></div></div></section>');
 
     var MEET='https://cdn.jsdelivr.net/gh/Ahmed-Shoman/sara-almahady@c0f92a68529286263422035e0b3b78d194cc653a/img/';
-    var MEETS=[['21-podcast','بودكاست يدي بيدك — كيف نساعد أبناءنا في التخطيط ووضع أهداف حياتية؟'],['22-conf-2025a','مؤتمر الاتصال والتواصل الأسري 2025'],['23-conf-2025b','مؤتمر الاتصال والتواصل الأسري 2025'],['24-conf-2026','مؤتمر المسؤولية الواعية 2026']];
+    var MEET2='https://cdn.jsdelivr.net/gh/Ahmed-Shoman/sara-almahady@d4f49b5d5074a8bc3781ef91fe875e21af183d7b/img/';
+    var MEETS=[[MEET2+'30-tahliya.png','لقاء شهر التحلية — أ. سارة الوحيدي'],[MEET2+'31-handasa-zoom.png','لقاء هندسة الأسرة — أ. سارة الوحيدي'],[MEET+'21-podcast.jpg','بودكاست يدي بيدك — كيف نساعد أبناءنا في التخطيط ووضع أهداف حياتية؟'],[MEET+'22-conf-2025a.jpg','مؤتمر الاتصال والتواصل الأسري 2025'],[MEET+'23-conf-2025b.jpg','مؤتمر الاتصال والتواصل الأسري 2025'],[MEET+'24-conf-2026.jpg','مؤتمر المسؤولية الواعية 2026']];
     var meet=el('<section class="sa sa-sec sa-said sa-meet" id="sa-meet"><div class="wrap"><div class="head"><span class="eyebrow">من حضوري ومشاركاتي</span><h2>لقاءات ومشاركات</h2><p>مختارات من مشاركاتي في المؤتمرات وحواراتي في البودكاست حول التربية والحياة الأسرية..</p></div><div class="sa-said-row">'+
-      MEETS.map(function(m){return '<a class="sa-said-card" href="'+MEET+m[0]+'.jpg" target="_blank" rel="noopener"><img loading="lazy" src="'+MEET+m[0]+'.jpg" alt="'+m[1]+'"></a>';}).join('')+
+      MEETS.map(function(m){return '<a class="sa-said-card" href="'+m[0]+'" target="_blank" rel="noopener"><img loading="lazy" src="'+m[0]+'" alt="'+m[1]+'"></a>';}).join('')+
       '</div></div></section>');
 
     var said=el('<section class="sa sa-sec sa-said" id="sa-said"><div class="wrap"><div class="head"><span class="eyebrow">آراء القارئات</span><h2>قالوا عن «أمومة بيضاء»</h2><p>رسائل وصلتنا من أمهات قرأن الكتاب، كما شاركنها معنا.</p></div><div class="sa-said-row">'+
